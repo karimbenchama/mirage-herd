@@ -2,3 +2,4 @@
 
 - 2024-12-12: add metadata generation script
 - 2024-12-16: update license headers
+- 2024-12-16: add opensea metadata fields
