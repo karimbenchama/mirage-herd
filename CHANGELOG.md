@@ -4,3 +4,4 @@
 - 2024-12-16: update license headers
 - 2024-12-16: add opensea metadata fields
 - 2024-12-25: tweak gas limits in config
+- 2024-12-27: add pinata upload helper
