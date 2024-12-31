@@ -6,3 +6,4 @@
 - 2024-12-25: tweak gas limits in config
 - 2024-12-27: add pinata upload helper
 - 2024-12-29: add events for tracking
+- 2024-12-31: configure hardhat network
