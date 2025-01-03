@@ -9,3 +9,4 @@
 - 2024-12-31: configure hardhat network
 - 2025-01-02: reduce contract size
 - 2025-01-03: add events for tracking
+- 2025-01-03: optimize tokenURI loop
